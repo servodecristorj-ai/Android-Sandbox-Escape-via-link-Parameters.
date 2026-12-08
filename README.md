@@ -34,3 +34,6 @@ SEO session generation and authentication.
 
 Report Analysis
 Note: The feedback below was generated as part of an automated analysis of the submitted report. It is NOT part of the report that was submitted by the user.
+ https://issuetracker.google.com/issues/591973592
+ https://www.facebook.com/support/?item_id=122205629654841922
+ https://www.facebook.com/support/?item_id=1323513594170144
